@@ -1,4 +1,4 @@
-`<?php
+<?php
 
 function stair($n)
 {
@@ -20,4 +20,4 @@ function stair($n)
     $n = 5;
     stair($n);
  
-?>`
+?>
